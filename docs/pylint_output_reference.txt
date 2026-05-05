@@ -1,0 +1,10 @@
+PS C:\Users\Santiago\Documents\python-projects\task_manager>
+pylint main.py
+
+************* Module main
+main.py:10:0: C0103: Variable name "miVariable" doesn't conform to snake_case (invalid-name)
+main.py:15:4: W0612: Unused variable 'x' (unused-variable)
+main.py:30:0: R0915: Too many statements (55/50) (too-many-statements)
+
+------------------------------------------------------------------
+Your code has been rated at 6.50/10

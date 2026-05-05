@@ -1,0 +1,13 @@
+[MASTER]
+ignore=venv,.venv
+
+[MESSAGES CONTROL]
+disable=all
+enable=invalid-name,unused-variable,too-many-statements
+
+[DESIGN]
+max-statements=50
+
+[REPORTS]
+reports=yes
+score=yes
